@@ -1,0 +1,10 @@
+The code in this repository is MIT licensed; see LICENSE.
+
+Not covered by that license:
+
+- My portrait: data/portrait.json,
+  docs/superpowers/specs/2026-11-22-living-card/portrait-reference.json, and the
+  cards drawn from it (assets/card.svg, assets/card-narrow.svg). All rights
+  reserved. Please don't reuse my likeness.
+- The fonts in tools/fonts/. Fraunces and JetBrains Mono are each under the SIL
+  Open Font License 1.1; their license files sit next to them.
